@@ -1,0 +1,42 @@
+# Each line is a file pattern followed by one or more owners.
+# The last matching pattern takes precedence.
+# For more details: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Default owner for all files
+* @jhayniffy
+
+# Frontend application code
+/app/* @jhayniffy
+/components/* @jhayniffy
+/hooks/* @jhayniffy
+/lib/* @jhayniffy
+
+# Backend / server code
+/server/* @jhayniffy
+
+# Smart contract integration
+/lib/contract.ts @jhayniffy
+/lib/stellar.ts @jhayniffy
+
+# Tests
+/__tests__/* @jhayniffy
+
+# Configuration files
+/*.js @jhayniffy
+/*.json @jhayniffy
+/*.ts @jhayniffy
+
+# Documentation
+/*.md @jhayniffy
+/docs/* @jhayniffy
+
+# CI/CD and GitHub configuration
+/.github/* @jhayniffy
+
+# Docker and deployment
+/Dockerfile @jhayniffy
+/docker-compose.yml @jhayniffy
+/docker/* @jhayniffy
+
+# Indexer
+/packages/indexer/* @jhayniffy
